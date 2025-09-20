@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NSBLPA Ownership - Investment opportunities and ownership structure in the National Sales Basketball League Players Association">
+    <title>Ownership - NSBLPA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'nsblpa-blue': '#1a365d',
+                        'nsblpa-light-blue': '#2b77ad',
+                        'nsblpa-orange': '#ffa500',
+                        'nsblpa-gold': '#d4af37',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue text-white sticky top-0 z-50 shadow-lg">
+        <nav class="max-w-6xl mx-auto px-5 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-bold hover:text-nsblpa-orange transition-colors">NSBLPA</a>
+            
+            <!-- Mobile menu button -->
+            <button class="md:hidden text-2xl" id="menuToggle" aria-label="Toggle navigation menu">
+                ☰
+            </button>
+            
+            <!-- Navigation links -->
+            <ul class="hidden md:flex space-x-8 text-lg font-medium" id="navLinks">
+                <li><a href="index.html" class="hover:text-nsblpa-orange transition-colors">Home</a></li>
+                <li><a href="ownership.html" class="text-nsblpa-orange">Ownership</a></li>
+                <li><a href="teams.html" class="hover:text-nsblpa-orange transition-colors">Teams</a></li>
+                <li><a href="apps.html" class="hover:text-nsblpa-orange transition-colors">Apps</a></li>
+                <li><a href="contact.html" class="hover:text-nsblpa-orange transition-colors">Contact</a></li>
+            </ul>
+            
+            <!-- Mobile menu -->
+            <div class="md:hidden fixed top-16 left-0 right-0 bg-nsblpa-blue shadow-lg hidden" id="mobileMenu">
+                <ul class="flex flex-col p-4 space-y-3 text-lg font-medium">
+                    <li><a href="index.html" class="block py-2 hover:text-nsblpa-orange transition-colors">Home</a></li>
+                    <li><a href="ownership.html" class="block py-2 text-nsblpa-orange">Ownership</a></li>
+                    <li><a href="teams.html" class="block py-2 hover:text-nsblpa-orange transition-colors">Teams</a></li>
+                    <li><a href="apps.html" class="block py-2 hover:text-nsblpa-orange transition-colors">Apps</a></li>
+                    <li><a href="contact.html" class="block py-2 hover:text-nsblpa-orange transition-colors">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue text-white py-20 relative overflow-hidden">
+            <div class="max-w-6xl mx-auto px-5 text-center relative z-10">
+                <h1 class="text-6xl font-extrabold mb-6 drop-shadow-lg">League Ownership</h1>
+                <p class="text-xl opacity-90">Join the revolution in professional sales competition</p>
+            </div>
+            
+            <!-- Background Pattern -->
+            <div class="absolute inset-0 opacity-10">
+                <div class="w-24 h-24 border-2 border-white absolute top-10 right-10 transform rotate-45 animate-pulse"></div>
+                <div class="w-16 h-16 border-2 border-white absolute bottom-20 left-20 transform rotate-12 animate-pulse delay-150"></div>
+                <div class="w-20 h-20 border-2 border-white absolute top-32 left-1/3 transform -rotate-12 animate-pulse delay-300"></div>
+            </div>
+        </section>
+
+        <!-- Ownership Overview -->
+        <section class="py-20 bg-white">
+            <div class="max-w-6xl mx-auto px-5">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-4xl font-bold text-nsblpa-blue mb-8">Investment Opportunity</h2>
+                        <p class="text-lg text-gray-700 mb-6 leading-relaxed">The National Sales Basketball League Players Association represents a unique investment opportunity in the rapidly growing sports entertainment and professional development sector.</p>
+                        <p class="text-lg text-gray-700 mb-6 leading-relaxed">Our innovative approach combines competitive sports entertainment with professional sales training, creating multiple revenue streams and unprecedented growth potential.</p>
+                        <p class="text-lg text-gray-700 leading-relaxed">As an owner, you'll be part of revolutionizing how sales professionals develop their skills, compete, and advance their careers while building a sustainable and profitable business.</p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="bg-gray-50 p-6 rounded-2xl text-center shadow-lg hover:scale-105 transition-transform">
+                            <div class="text-4xl font-bold text-nsblpa-blue mb-2">$2.5M</div>
+                            <div class="text-gray-600 font-medium">Annual Revenue Target</div>
+                        </div>
+                        <div class="bg-gray-50 p-6 rounded-2xl text-center shadow-lg hover:scale-105 transition-transform">
+                            <div class="text-4xl font-bold text-nsblpa-blue mb-2">7</div>
+                            <div class="text-gray-600 font-medium">Professional Teams</div>
+                        </div>
+                        <div class="bg-gray-50 p-6 rounded-2xl text-center shadow-lg hover:scale-105 transition-transform">
+                            <div class="text-4xl font-bold text-nsblpa-blue mb-2">1000+</div>
+                            <div class="text-gray-600 font-medium">Active Players</div>
+                        </div>
+                        <div class="bg-gray-50 p-6 rounded-2xl text-center shadow-lg hover:scale-105 transition-transform">
+                            <div class="text-4xl font-bold text-nsblpa-blue mb-2">15+</div>
+                            <div class="text-gray-600 font-medium">Revenue Streams</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Investment Tiers -->
+        <section class="py-20 bg-gray-100">
+            <div class="max-w-7xl mx-auto px-5">
+                <h2 class="text-5xl font-bold text-center text-nsblpa-blue mb-16">Investment Tiers</h2>
+                <div class="grid lg:grid-cols-3 gap-8">
+                    <!-- Bronze Partner -->
+                    <div class="bg-white rounded-3xl p-8 text-center shadow-xl hover:scale-105 hover:shadow-2xl transition-all duration-300 relative">
+                        <div class="w-20 h-20 bg-gradient-to-r from-amber-600 to-amber-700 rounded-full flex items-center justify-center text-white text-3xl mx-auto mb-6">
+                            🥉
+                        </div>
+                        <h3 class="text-2xl font-bold text-nsblpa-blue mb-4">Bronze Partner</h3>
+                        <div class="text-4xl font-bold text-nsblpa-blue mb-8">$50K</div>
+                        <ul class="text-left space-y-3 mb-8">
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> 5% equity stake</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> Quarterly financial reports</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> Access to owner meetings</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> League merchandise</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> VIP event invitations</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> Brand partnership opportunities</li>
+                        </ul>
+                        <button class="w-full bg-nsblpa-blue text-white py-4 px-6 rounded-full font-bold text-lg hover:bg-nsblpa-light-blue transition-colors" onclick="handleTierClick('Bronze Partner')">
+                            Get Started
+                        </button>
+                    </div>
+
+                    <!-- Silver Partner - Featured -->
+                    <div class="bg-white rounded-3xl p-8 text-center shadow-2xl scale-110 border-4 border-nsblpa-gold relative">
+                        <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-nsblpa-gold text-white px-6 py-2 rounded-full text-sm font-bold">
+                            MOST POPULAR
+                        </div>
+                        <div class="w-20 h-20 bg-gradient-to-r from-gray-400 to-gray-500 rounded-full flex items-center justify-center text-white text-3xl mx-auto mb-6">
+                            🥈
+                        </div>
+                        <h3 class="text-2xl font-bold text-nsblpa-blue mb-4">Silver Partner</h3>
+                        <div class="text-4xl font-bold text-nsblpa-blue mb-8">$150K</div>
+                        <ul class="text-left space-y-3 mb-8">
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> 15% equity stake</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> Monthly financial reports</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> Board meeting participation</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> Strategic decision input</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> Premium brand placement</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> Team sponsorship rights</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> Revenue sharing priority</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> Executive networking access</li>
+                        </ul>
+                        <button class="w-full bg-nsblpa-gold text-white py-4 px-6 rounded-full font-bold text-lg hover:bg-yellow-600 transition-colors" onclick="handleTierClick('Silver Partner')">
+                            Most Popular
+                        </button>
+                    </div>
+
+                    <!-- Gold Partner -->
+                    <div class="bg-white rounded-3xl p-8 text-center shadow-xl hover:scale-105 hover:shadow-2xl transition-all duration-300 relative">
+                        <div class="w-20 h-20 bg-gradient-to-r from-yellow-500 to-yellow-600 rounded-full flex items-center justify-center text-white text-3xl mx-auto mb-6">
+                            🥇
+                        </div>
+                        <h3 class="text-2xl font-bold text-nsblpa-blue mb-4">Gold Partner</h3>
+                        <div class="text-4xl font-bold text-nsblpa-blue mb-8">$500K</div>
+                        <ul class="text-left space-y-3 mb-8">
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> 25% equity stake</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> Weekly performance reports</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> Board seat guaranteed</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> Veto power on major decisions</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> Exclusive marketing rights</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> Team ownership opportunities</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> Technology licensing deals</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> International expansion rights</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-3">✓</span> Exit strategy preferences</li>
+                        </ul>
+                        <button class="w-full bg-nsblpa-blue text-white py-4 px-6 rounded-full font-bold text-lg hover:bg-nsblpa-light-blue transition-colors" onclick="handleTierClick('Gold Partner')">
+                            Elite Access
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Owner Benefits -->
+        <section class="py-20 bg-white">
+            <div class="max-w-6xl mx-auto px-5">
+                <h2 class="text-4xl font-bold text-center text-nsblpa-blue mb-16">Owner Benefits</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="text-center p-8 hover:scale-105 transition-transform">
+                        <div class="w-24 h-24 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-3xl mx-auto mb-6">
+                            📈
+                        </div>
+                        <h3 class="text-2xl font-bold text-nsblpa-blue mb-4">Revenue Growth</h3>
+                        <p class="text-gray-600 leading-relaxed">Multiple revenue streams including team fees, app subscriptions, advertising, sponsorships, and merchandise sales ensure consistent growth potential.</p>
+                    </div>
+
+                    <div class="text-center p-8 hover:scale-105 transition-transform">
+                        <div class="w-24 h-24 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-3xl mx-auto mb-6">
+                            🌐
+                        </div>
+                        <h3 class="text-2xl font-bold text-nsblpa-blue mb-4">Market Expansion</h3>
+                        <p class="text-gray-600 leading-relaxed">Opportunities to expand into new markets, develop international leagues, and scale the business model across different regions.</p>
+                    </div>
+
+                    <div class="text-center p-8 hover:scale-105 transition-transform">
+                        <div class="w-24 h-24 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-3xl mx-auto mb-6">
+                            🤝
+                        </div>
+                        <h3 class="text-2xl font-bold text-nsblpa-blue mb-4">Strategic Partnerships</h3>
+                        <p class="text-gray-600 leading-relaxed">Access to partnership opportunities with major corporations, sales training companies, and technology providers in the space.</p>
+                    </div>
+
+                    <div class="text-center p-8 hover:scale-105 transition-transform">
+                        <div class="w-24 h-24 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-3xl mx-auto mb-6">
+                            💡
+                        </div>
+                        <h3 class="text-2xl font-bold text-nsblpa-blue mb-4">Innovation Leadership</h3>
+                        <p class="text-gray-600 leading-relaxed">Be at the forefront of innovation in sales training and professional development through gamification and competitive sports.</p>
+                    </div>
+
+                    <div class="text-center p-8 hover:scale-105 transition-transform">
+                        <div class="w-24 h-24 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-3xl mx-auto mb-6">
+                            🎯
+                        </div>
+                        <h3 class="text-2xl font-bold text-nsblpa-blue mb-4">Targeted Demographics</h3>
+                        <p class="text-gray-600 leading-relaxed">Access to highly engaged, high-income professionals in the sales industry - a lucrative demographic for various business opportunities.</p>
+                    </div>
+
+                    <div class="text-center p-8 hover:scale-105 transition-transform">
+                        <div class="w-24 h-24 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-3xl mx-auto mb-6">
+                            🚀
+                        </div>
+                        <h3 class="text-2xl font-bold text-nsblpa-blue mb-4">Exit Opportunities</h3>
+                        <p class="text-gray-600 leading-relaxed">Multiple exit strategies including acquisition opportunities, IPO potential, and franchise licensing models for maximum returns.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact CTA -->
+        <section class="py-20 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue text-white text-center">
+            <div class="max-w-4xl mx-auto px-5">
+                <h2 class="text-4xl font-bold mb-4">Ready to Join Our Ownership Team?</h2>
+                <p class="text-xl mb-8 opacity-90">Take the next step in revolutionary sports entertainment and professional development</p>
+                <a href="contact.html" class="inline-block bg-nsblpa-orange text-white px-12 py-4 rounded-full font-bold text-xl hover:scale-105 transition-transform shadow-lg hover:shadow-2xl">
+                    Contact Us Today
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-nsblpa-blue text-white py-12">
+        <div class="max-w-6xl mx-auto px-5">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold text-nsblpa-orange mb-4">League</h3>
+                    <ul class="space-y-2">
+                        <li><a href="ownership.html" class="hover:text-nsblpa-orange transition-colors">Ownership</a></li>
+                        <li><a href="teams.html" class="hover:text-nsblpa-orange transition-colors">Teams</a></li>
+                        <li><a href="apps.html" class="hover:text-nsblpa-orange transition-colors">Apps</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold text-nsblpa-orange mb-4">Teams</h3>
+                    <ul class="space-y-2">
+                        <li><a href="https://newyorkprofitpursuers.com/" target="_blank" rel="noopener" class="hover:text-nsblpa-orange transition-colors">New York Profit Pursuers</a></li>
+                        <li><a href="https://atlantarevenuerockstars.com/" target="_blank" rel="noopener" class="hover:text-nsblpa-orange transition-colors">Atlanta Revenue Rockstars</a></li>
+                        <li><a href="https://chicagosalessharks.com/" target="_blank" rel="noopener" class="hover:text-nsblpa-orange transition-colors">Chicago Sales Sharks</a></li>
+                        <li><a href="https://miamirevenuerunners.com/" target="_blank" rel="noopener" class="hover:text-nsblpa-orange transition-colors">Miami Revenue Runners</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold text-nsblpa-orange mb-4">Connect</h3>
+                    <ul class="space-y-2">
+                        <li><a href="contact.html" class="hover:text-nsblpa-orange transition-colors">Contact Us</a></li>
+                        <li><a href="salesbets-athlete.html" class="hover:text-nsblpa-orange transition-colors">SalesBets Athletes</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-600 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 National Sales Basketball League Players Association. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle - VANILLA JS
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!menuToggle.contains(e.target) && !mobileMenu.contains(e.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+
+        // Tier card interactions
+        function handleTierClick(tierName) {
+            alert(`Thank you for your interest in the ${tierName} tier! Please contact us for more information.`);
+        }
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0) scale(1)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.addEventListener('DOMContentLoaded', () => {
+            const animatedElements = document.querySelectorAll('.bg-white.rounded-3xl, .text-center.p-8, .bg-gray-50');
+            animatedElements.forEach((element, index) => {
+                element.style.opacity = '0';
+                element.style.transform = 'translateY(50px) scale(0.95)';
+                element.style.transition = `opacity 0.6s ease ${index * 0.1}s, transform 0.6s ease ${index * 0.1}s`;
+                observer.observe(element);
+            });
+        });
+    </script>
+</body>
+</html>

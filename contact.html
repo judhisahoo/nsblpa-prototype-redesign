@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact NSBLPA - Get in touch with the National Sales Basketball League Players Association">
+    <title>Contact - NSBLPA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'nsblpa-blue': '#1a365d',
+                        'nsblpa-light-blue': '#2b77ad',
+                        'nsblpa-orange': '#ffa500',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue text-white sticky top-0 z-50 shadow-lg">
+        <nav class="max-w-6xl mx-auto px-5 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-bold hover:text-nsblpa-orange transition-colors">NSBLPA</a>
+            
+            <!-- Mobile menu button -->
+            <button class="md:hidden text-2xl" id="menuToggle" aria-label="Toggle navigation menu">
+                ☰
+            </button>
+            
+            <!-- Navigation links -->
+            <ul class="hidden md:flex space-x-8 text-lg font-medium" id="navLinks">
+                <li><a href="index.html" class="hover:text-nsblpa-orange transition-colors">Home</a></li>
+                <li><a href="ownership.html" class="hover:text-nsblpa-orange transition-colors">Ownership</a></li>
+                <li><a href="teams.html" class="hover:text-nsblpa-orange transition-colors">Teams</a></li>
+                <li><a href="apps.html" class="hover:text-nsblpa-orange transition-colors">Apps</a></li>
+                <li><a href="contact.html" class="text-nsblpa-orange">Contact</a></li>
+            </ul>
+            
+            <!-- Mobile menu -->
+            <div class="md:hidden fixed top-16 left-0 right-0 bg-nsblpa-blue shadow-lg hidden" id="mobileMenu">
+                <ul class="flex flex-col p-4 space-y-3 text-lg font-medium">
+                    <li><a href="index.html" class="block py-2 hover:text-nsblpa-orange transition-colors">Home</a></li>
+                    <li><a href="ownership.html" class="block py-2 hover:text-nsblpa-orange transition-colors">Ownership</a></li>
+                    <li><a href="teams.html" class="block py-2 hover:text-nsblpa-orange transition-colors">Teams</a></li>
+                    <li><a href="apps.html" class="block py-2 hover:text-nsblpa-orange transition-colors">Apps</a></li>
+                    <li><a href="contact.html" class="block py-2 text-nsblpa-orange">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue text-white py-16">
+            <div class="max-w-6xl mx-auto px-5 text-center">
+                <h1 class="text-5xl font-extrabold mb-4">Contact Us</h1>
+                <p class="text-xl opacity-90">Get in touch with the NSBLPA team</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="py-20 bg-gray-100">
+            <div class="max-w-6xl mx-auto px-5">
+                <div class="grid lg:grid-cols-2 gap-12">
+                    <!-- Contact Form -->
+                    <div class="bg-white rounded-3xl p-8 shadow-xl">
+                        <!-- Success Message -->
+                        <div class="hidden bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded-xl mb-6" id="successMessage">
+                            <p class="text-center font-medium">Thank you for your message! We'll get back to you within 24 hours.</p>
+                        </div>
+                        
+                        <h2 class="text-3xl font-bold text-nsblpa-blue mb-8">Send us a Message</h2>
+                        <form id="contactForm" class="space-y-6">
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="firstName" class="block text-gray-700 font-medium mb-2">First Name</label>
+                                    <input type="text" id="firstName" name="firstName" required 
+                                           class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-nsblpa-blue focus:ring-4 focus:ring-nsblpa-blue focus:ring-opacity-20 transition-all">
+                                </div>
+                                <div>
+                                    <label for="lastName" class="block text-gray-700 font-medium mb-2">Last Name</label>
+                                    <input type="text" id="lastName" name="lastName" required 
+                                           class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-nsblpa-blue focus:ring-4 focus:ring-nsblpa-blue focus:ring-opacity-20 transition-all">
+                                </div>
+                            </div>
+                            <div>
+                                <label for="email" class="block text-gray-700 font-medium mb-2">Email Address</label>
+                                <input type="email" id="email" name="email" required 
+                                       class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-nsblpa-blue focus:ring-4 focus:ring-nsblpa-blue focus:ring-opacity-20 transition-all">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-gray-700 font-medium mb-2">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" 
+                                       class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-nsblpa-blue focus:ring-4 focus:ring-nsblpa-blue focus:ring-opacity-20 transition-all">
+                            </div>
+                            <div>
+                                <label for="inquiry" class="block text-gray-700 font-medium mb-2">Inquiry Type</label>
+                                <select id="inquiry" name="inquiry" required 
+                                        class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-nsblpa-blue focus:ring-4 focus:ring-nsblpa-blue focus:ring-opacity-20 transition-all">
+                                    <option value="">Select an option</option>
+                                    <option value="ownership">Ownership Opportunities</option>
+                                    <option value="team">Team Information</option>
+                                    <option value="player">Player Registration</option>
+                                    <option value="partnership">Partnership</option>
+                                    <option value="media">Media Inquiry</option>
+                                    <option value="support">Technical Support</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="message" class="block text-gray-700 font-medium mb-2">Message</label>
+                                <textarea id="message" name="message" rows="5" required 
+                                          placeholder="Tell us how we can help you..."
+                                          class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-nsblpa-blue focus:ring-4 focus:ring-nsblpa-blue focus:ring-opacity-20 transition-all resize-vertical"></textarea>
+                            </div>
+                            <button type="submit" id="submitBtn" 
+                                    class="w-full bg-nsblpa-blue text-white py-4 px-6 rounded-full font-bold text-lg hover:bg-nsblpa-light-blue transition-colors disabled:bg-gray-400 disabled:cursor-not-allowed">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="space-y-6">
+                        <div class="bg-white rounded-3xl p-8 shadow-lg hover:scale-105 transition-transform">
+                            <div class="flex items-start">
+                                <div class="w-16 h-16 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-2xl mr-6 flex-shrink-0">
+                                    📧
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold text-nsblpa-blue mb-3">Email Us</h3>
+                                    <p class="text-gray-600 mb-3">Send us an email and we'll respond within 24 hours.</p>
+                                    <div class="text-nsblpa-blue font-bold">info@nsblpa.com</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-3xl p-8 shadow-lg hover:scale-105 transition-transform">
+                            <div class="flex items-start">
+                                <div class="w-16 h-16 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-2xl mr-6 flex-shrink-0">
+                                    📞
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold text-nsblpa-blue mb-3">Call Us</h3>
+                                    <p class="text-gray-600 mb-3">Speak directly with our team during business hours.</p>
+                                    <div class="text-nsblpa-blue font-bold">+1 (555) 123-4567</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-3xl p-8 shadow-lg hover:scale-105 transition-transform">
+                            <div class="flex items-start">
+                                <div class="w-16 h-16 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-2xl mr-6 flex-shrink-0">
+                                    🏢
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold text-nsblpa-blue mb-3">Visit Us</h3>
+                                    <p class="text-gray-600 mb-3">Stop by our headquarters for an in-person meeting.</p>
+                                    <div class="text-nsblpa-blue font-bold">
+                                        123 Sales League Blvd<br>
+                                        Professional Plaza, Suite 456<br>
+                                        Business City, BC 12345
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-3xl p-8 shadow-lg hover:scale-105 transition-transform">
+                            <div class="flex items-start">
+                                <div class="w-16 h-16 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-2xl mr-6 flex-shrink-0">
+                                    ⏰
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold text-nsblpa-blue mb-3">Business Hours</h3>
+                                    <p class="text-gray-600 mb-3">We're available during these times.</p>
+                                    <div class="text-nsblpa-blue font-bold">
+                                        Monday - Friday: 9:00 AM - 6:00 PM<br>
+                                        Saturday: 10:00 AM - 4:00 PM<br>
+                                        Sunday: Closed
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Links -->
+        <section class="py-20 bg-white">
+            <div class="max-w-6xl mx-auto px-5">
+                <h2 class="text-4xl font-bold text-center text-nsblpa-blue mb-12">Quick Links</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-gray-50 p-6 rounded-2xl text-center hover:bg-nsblpa-blue hover:text-white transition-all duration-300 group">
+                        <h3 class="text-xl font-bold mb-3 text-nsblpa-blue group-hover:text-white">Investment Opportunities</h3>
+                        <p class="text-gray-600 group-hover:text-gray-200 mb-4">Learn about ownership tiers and investment opportunities in the NSBLPA</p>
+                        <a href="ownership.html" class="inline-block bg-nsblpa-blue text-white group-hover:bg-white group-hover:text-nsblpa-blue px-6 py-2 rounded-full font-medium transition-all">
+                            View Details
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-2xl text-center hover:bg-nsblpa-blue hover:text-white transition-all duration-300 group">
+                        <h3 class="text-xl font-bold mb-3 text-nsblpa-blue group-hover:text-white">Join a Team</h3>
+                        <p class="text-gray-600 group-hover:text-gray-200 mb-4">Find out how to join one of our professional sales teams</p>
+                        <a href="teams.html" class="inline-block bg-nsblpa-blue text-white group-hover:bg-white group-hover:text-nsblpa-blue px-6 py-2 rounded-full font-medium transition-all">
+                            Explore Teams
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-2xl text-center hover:bg-nsblpa-blue hover:text-white transition-all duration-300 group">
+                        <h3 class="text-xl font-bold mb-3 text-nsblpa-blue group-hover:text-white">Download Apps</h3>
+                        <p class="text-gray-600 group-hover:text-gray-200 mb-4">Get our mobile apps for teams, fans, and league management</p>
+                        <a href="apps.html" class="inline-block bg-nsblpa-blue text-white group-hover:bg-white group-hover:text-nsblpa-blue px-6 py-2 rounded-full font-medium transition-all">
+                            Get Apps
+                        </a>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-2xl text-center hover:bg-nsblpa-blue hover:text-white transition-all duration-300 group">
+                        <h3 class="text-xl font-bold mb-3 text-nsblpa-blue group-hover:text-white">SalesBets Athletes</h3>
+                        <p class="text-gray-600 group-hover:text-gray-200 mb-4">Discover the exciting world of SalesBets athlete competitions</p>
+                        <a href="salesbets-athlete.html" class="inline-block bg-nsblpa-blue text-white group-hover:bg-white group-hover:text-nsblpa-blue px-6 py-2 rounded-full font-medium transition-all">
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-nsblpa-blue text-white py-12">
+        <div class="max-w-6xl mx-auto px-5">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold text-nsblpa-orange mb-4">League</h3>
+                    <ul class="space-y-2">
+                        <li><a href="ownership.html" class="hover:text-nsblpa-orange transition-colors">Ownership</a></li>
+                        <li><a href="teams.html" class="hover:text-nsblpa-orange transition-colors">Teams</a></li>
+                        <li><a href="apps.html" class="hover:text-nsblpa-orange transition-colors">Apps</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold text-nsblpa-orange mb-4">Teams</h3>
+                    <ul class="space-y-2">
+                        <li><a href="https://newyorkprofitpursuers.com/" target="_blank" rel="noopener" class="hover:text-nsblpa-orange transition-colors">New York Profit Pursuers</a></li>
+                        <li><a href="https://atlantarevenuerockstars.com/" target="_blank" rel="noopener" class="hover:text-nsblpa-orange transition-colors">Atlanta Revenue Rockstars</a></li>
+                        <li><a href="https://chicagosalessharks.com/" target="_blank" rel="noopener" class="hover:text-nsblpa-orange transition-colors">Chicago Sales Sharks</a></li>
+                        <li><a href="https://miamirevenuerunners.com/" target="_blank" rel="noopener" class="hover:text-nsblpa-orange transition-colors">Miami Revenue Runners</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold text-nsblpa-orange mb-4">Connect</h3>
+                    <ul class="space-y-2">
+                        <li><a href="contact.html" class="hover:text-nsblpa-orange transition-colors">Contact Us</a></li>
+                        <li><a href="salesbets-athlete.html" class="hover:text-nsblpa-orange transition-colors">SalesBets Athletes</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-600 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 National Sales Basketball League Players Association. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle - VANILLA JS
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!menuToggle.contains(e.target) && !mobileMenu.contains(e.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+
+        // Form handling
+        const contactForm = document.getElementById('contactForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const successMessage = document.getElementById('successMessage');
+
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Disable submit button
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Sending...';
+
+            // Simulate form submission
+            setTimeout(() => {
+                // Show success message
+                successMessage.classList.remove('hidden');
+                
+                // Reset form
+                contactForm.reset();
+                
+                // Reset button
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Send Message';
+
+                // Hide success message after 5 seconds
+                setTimeout(() => {
+                    successMessage.classList.add('hidden');
+                }, 5000);
+
+                // Scroll to show success message
+                successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }, 1500);
+        });
+
+        // Form validation
+        const inputs = document.querySelectorAll('input[required], select[required], textarea[required]');
+        inputs.forEach(input => {
+            input.addEventListener('blur', function() {
+                if (this.value.trim() === '') {
+                    this.classList.add('border-red-500');
+                    this.classList.remove('border-green-500');
+                } else {
+                    this.classList.add('border-green-500');
+                    this.classList.remove('border-red-500');
+                }
+            });
+
+            input.addEventListener('input', function() {
+                if (this.value.trim() !== '') {
+                    this.classList.remove('border-red-500');
+                    this.classList.add('border-gray-200');
+                }
+            });
+        });
+
+        // Email validation
+        const emailInput = document.getElementById('email');
+        emailInput.addEventListener('blur', function() {
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (this.value && !emailPattern.test(this.value)) {
+                this.classList.add('border-red-500');
+                this.classList.remove('border-green-500');
+            } else if (this.value) {
+                this.classList.add('border-green-500');
+                this.classList.remove('border-red-500');
+            }
+        });
+
+        // Phone number formatting
+        const phoneInput = document.getElementById('phone');
+        phoneInput.addEventListener('input', function() {
+            let value = this.value.replace(/\D/g, '');
+            if (value.length >= 6) {
+                value = value.replace(/(\d{3})(\d{3})(\d{4})/, '($1) $2-$3');
+            } else if (value.length >= 3) {
+                value = value.replace(/(\d{3})(\d{3})/, '($1) $2');
+            }
+            this.value = value;
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0) scale(1)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe cards for animation
+        document.addEventListener('DOMContentLoaded', () => {
+            const animatedCards = document.querySelectorAll('.bg-white.rounded-3xl, .bg-gray-50');
+            animatedCards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(30px) scale(0.95)';
+                card.style.transition = `opacity 0.6s ease ${index * 0.1}s, transform 0.6s ease ${index * 0.1}s`;
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>

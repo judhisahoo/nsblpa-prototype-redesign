@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Sales Teams in the NSBLPA - Discover all 7 teams competing across major markets">
+    <title>Teams - NSBLPA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'nsblpa-blue': '#1a365d',
+                        'nsblpa-light-blue': '#2b77ad',
+                        'nsblpa-orange': '#ffa500',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue text-white sticky top-0 z-50 shadow-lg">
+        <nav class="max-w-6xl mx-auto px-5 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-bold hover:text-nsblpa-orange transition-colors">NSBLPA</a>
+            
+            <!-- Mobile menu button -->
+            <button class="md:hidden text-2xl" id="menuToggle" aria-label="Toggle navigation menu">
+                ☰
+            </button>
+            
+            <!-- Navigation links -->
+            <ul class="hidden md:flex space-x-8 text-lg font-medium" id="navLinks">
+                <li><a href="index.html" class="hover:text-nsblpa-orange transition-colors">Home</a></li>
+                <li><a href="ownership.html" class="hover:text-nsblpa-orange transition-colors">Ownership</a></li>
+                <li><a href="teams.html" class="text-nsblpa-orange">Teams</a></li>
+                <li><a href="apps.html" class="hover:text-nsblpa-orange transition-colors">Apps</a></li>
+                <li><a href="contact.html" class="hover:text-nsblpa-orange transition-colors">Contact</a></li>
+            </ul>
+            
+            <!-- Mobile menu -->
+            <div class="md:hidden fixed top-16 left-0 right-0 bg-nsblpa-blue shadow-lg hidden" id="mobileMenu">
+                <ul class="flex flex-col p-4 space-y-3 text-lg font-medium">
+                    <li><a href="index.html" class="block py-2 hover:text-nsblpa-orange transition-colors">Home</a></li>
+                    <li><a href="ownership.html" class="block py-2 hover:text-nsblpa-orange transition-colors">Ownership</a></li>
+                    <li><a href="teams.html" class="block py-2 text-nsblpa-orange">Teams</a></li>
+                    <li><a href="apps.html" class="block py-2 hover:text-nsblpa-orange transition-colors">Apps</a></li>
+                    <li><a href="contact.html" class="block py-2 hover:text-nsblpa-orange transition-colors">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue text-white py-16">
+            <div class="max-w-6xl mx-auto px-5 text-center">
+                <h1 class="text-5xl font-extrabold mb-4">Professional Teams</h1>
+                <p class="text-xl opacity-90">Meet the 7 elite sales teams competing in the NSBLPA</p>
+            </div>
+        </section>
+
+        <!-- Teams Grid -->
+        <section class="py-20 bg-gray-100">
+            <div class="max-w-7xl mx-auto px-5">
+                <div class="grid lg:grid-cols-2 xl:grid-cols-3 gap-8">
+                    <!-- New York Team -->
+                    <div class="bg-white rounded-3xl p-8 shadow-lg hover:scale-105 hover:shadow-2xl transition-all duration-300 border-t-4 border-nsblpa-blue">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-2xl font-bold mr-4">
+                                NY
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-nsblpa-blue">Profit Pursuers</h3>
+                                <p class="text-nsblpa-light-blue font-medium">New York</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-6 leading-relaxed">
+                            The most aggressive sales team in the league, known for their relentless pursuit of revenue and innovative closing techniques in the competitive New York market.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mb-6 bg-gray-50 rounded-xl p-4">
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-nsblpa-blue">142%</div>
+                                <div class="text-sm text-gray-600">Quota Achievement</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-nsblpa-blue">89</div>
+                                <div class="text-sm text-gray-600">Active Players</div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <a href="https://newyorkprofitpursuers.com/" target="_blank" rel="noopener" 
+                               class="flex-1 bg-nsblpa-blue text-white py-3 px-6 rounded-full text-center font-medium hover:bg-nsblpa-light-blue transition-colors">
+                                Visit Team Site
+                            </a>
+                            <a href="apps.html" class="flex-1 border-2 border-nsblpa-blue text-nsblpa-blue py-3 px-6 rounded-full text-center font-medium hover:bg-nsblpa-blue hover:text-white transition-colors">
+                                Get Team App
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Atlanta Team -->
+                    <div class="bg-white rounded-3xl p-8 shadow-lg hover:scale-105 hover:shadow-2xl transition-all duration-300 border-t-4 border-nsblpa-blue">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-2xl font-bold mr-4">
+                                ATL
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-nsblpa-blue">Revenue Rockstars</h3>
+                                <p class="text-nsblpa-light-blue font-medium">Atlanta</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-6 leading-relaxed">
+                            Southern hospitality meets fierce competition. The Atlanta Revenue Rockstars combine charm with cutting-edge sales strategies to dominate the Southeast market.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mb-6 bg-gray-50 rounded-xl p-4">
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-nsblpa-blue">156%</div>
+                                <div class="text-sm text-gray-600">Quota Achievement</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-nsblpa-blue">76</div>
+                                <div class="text-sm text-gray-600">Active Players</div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <a href="https://atlantarevenuerockstars.com/" target="_blank" rel="noopener" 
+                               class="flex-1 bg-nsblpa-blue text-white py-3 px-6 rounded-full text-center font-medium hover:bg-nsblpa-light-blue transition-colors">
+                                Visit Team Site
+                            </a>
+                            <a href="apps.html" class="flex-1 border-2 border-nsblpa-blue text-nsblpa-blue py-3 px-6 rounded-full text-center font-medium hover:bg-nsblpa-blue hover:text-white transition-colors">
+                                Get Team App
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Denver Team -->
+                    <div class="bg-white rounded-3xl p-8 shadow-lg hover:scale-105 hover:shadow-2xl transition-all duration-300 border-t-4 border-nsblpa-blue">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-2xl font-bold mr-4">
+                                DEN
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-nsblpa-blue">Deal Dynamos</h3>
+                                <p class="text-nsblpa-light-blue font-medium">Denver</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-6 leading-relaxed">
+                            High-altitude, high-performance sales professionals. The Denver Deal Dynamos thrive in the mountain market with explosive energy and deal-closing precision.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mb-6 bg-gray-50 rounded-xl p-4">
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-nsblpa-blue">134%</div>
+                                <div class="text-sm text-gray-600">Quota Achievement</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-nsblpa-blue">82</div>
+                                <div class="text-sm text-gray-600">Active Players</div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <a href="https://denverdealdynamos.com/" target="_blank" rel="noopener" 
+                               class="flex-1 bg-nsblpa-blue text-white py-3 px-6 rounded-full text-center font-medium hover:bg-nsblpa-light-blue transition-colors">
+                                Visit Team Site
+                            </a>
+                            <a href="apps.html" class="flex-1 border-2 border-nsblpa-blue text-nsblpa-blue py-3 px-6 rounded-full text-center font-medium hover:bg-nsblpa-blue hover:text-white transition-colors">
+                                Get Team App
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Chicago Team -->
+                    <div class="bg-white rounded-3xl p-8 shadow-lg hover:scale-105 hover:shadow-2xl transition-all duration-300 border-t-4 border-nsblpa-blue">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-2xl font-bold mr-4">
+                                CHI
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-nsblpa-blue">Sales Sharks</h3>
+                                <p class="text-nsblpa-light-blue font-medium">Chicago</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-6 leading-relaxed">
+                            Fierce competitors in the Windy City. The Chicago Sales Sharks are known for their tactical approach and ability to close deals in any market condition.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mb-6 bg-gray-50 rounded-xl p-4">
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-nsblpa-blue">148%</div>
+                                <div class="text-sm text-gray-600">Quota Achievement</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-nsblpa-blue">94</div>
+                                <div class="text-sm text-gray-600">Active Players</div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <a href="https://chicagosalessharks.com/" target="_blank" rel="noopener" 
+                               class="flex-1 bg-nsblpa-blue text-white py-3 px-6 rounded-full text-center font-medium hover:bg-nsblpa-light-blue transition-colors">
+                                Visit Team Site
+                            </a>
+                            <a href="apps.html" class="flex-1 border-2 border-nsblpa-blue text-nsblpa-blue py-3 px-6 rounded-full text-center font-medium hover:bg-nsblpa-blue hover:text-white transition-colors">
+                                Get Team App
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Texas Team -->
+                    <div class="bg-white rounded-3xl p-8 shadow-lg hover:scale-105 hover:shadow-2xl transition-all duration-300 border-t-4 border-nsblpa-blue">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-2xl font-bold mr-4">
+                                TX
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-nsblpa-blue">Deal Makers</h3>
+                                <p class="text-nsblpa-light-blue font-medium">Texas</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-6 leading-relaxed">
+                            Everything's bigger in Texas, including sales numbers. The Texas Deal Makers team brings Lone Star State confidence to every negotiation and deal.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mb-6 bg-gray-50 rounded-xl p-4">
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-nsblpa-blue">162%</div>
+                                <div class="text-sm text-gray-600">Quota Achievement</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-nsblpa-blue">103</div>
+                                <div class="text-sm text-gray-600">Active Players</div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <a href="https://texasdealmakersteam.com/" target="_blank" rel="noopener" 
+                               class="flex-1 bg-nsblpa-blue text-white py-3 px-6 rounded-full text-center font-medium hover:bg-nsblpa-light-blue transition-colors">
+                                Visit Team Site
+                            </a>
+                            <a href="apps.html" class="flex-1 border-2 border-nsblpa-blue text-nsblpa-blue py-3 px-6 rounded-full text-center font-medium hover:bg-nsblpa-blue hover:text-white transition-colors">
+                                Get Team App
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- DC Team -->
+                    <div class="bg-white rounded-3xl p-8 shadow-lg hover:scale-105 hover:shadow-2xl transition-all duration-300 border-t-4 border-nsblpa-blue">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-2xl font-bold mr-4">
+                                DC
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-nsblpa-blue">Sales Eagles</h3>
+                                <p class="text-nsblpa-light-blue font-medium">Washington D.C.</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-6 leading-relaxed">
+                            Strategic sales professionals in the nation's capital. The DC Sales Eagles soar above the competition with government and enterprise sales expertise.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mb-6 bg-gray-50 rounded-xl p-4">
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-nsblpa-blue">139%</div>
+                                <div class="text-sm text-gray-600">Quota Achievement</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-nsblpa-blue">71</div>
+                                <div class="text-sm text-gray-600">Active Players</div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <a href="https://dcsaleseagles.com/" target="_blank" rel="noopener" 
+                               class="flex-1 bg-nsblpa-blue text-white py-3 px-6 rounded-full text-center font-medium hover:bg-nsblpa-light-blue transition-colors">
+                                Visit Team Site
+                            </a>
+                            <a href="apps.html" class="flex-1 border-2 border-nsblpa-blue text-nsblpa-blue py-3 px-6 rounded-full text-center font-medium hover:bg-nsblpa-blue hover:text-white transition-colors">
+                                Get Team App
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Miami Team -->
+                    <div class="bg-white rounded-3xl p-8 shadow-lg hover:scale-105 hover:shadow-2xl transition-all duration-300 border-t-4 border-nsblpa-blue">
+                        <div class="flex items-center mb-6">
+                            <div class="w-16 h-16 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-2xl font-bold mr-4">
+                                MIA
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-nsblpa-blue">Revenue Runners</h3>
+                                <p class="text-nsblpa-light-blue font-medium">Miami</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-6 leading-relaxed">
+                            Fast-paced sales action in the Magic City. The Miami Revenue Runners combine international business acumen with high-energy sales performance.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mb-6 bg-gray-50 rounded-xl p-4">
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-nsblpa-blue">145%</div>
+                                <div class="text-sm text-gray-600">Quota Achievement</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-nsblpa-blue">88</div>
+                                <div class="text-sm text-gray-600">Active Players</div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <a href="https://miamirevenuerunners.com/" target="_blank" rel="noopener" 
+                               class="flex-1 bg-nsblpa-blue text-white py-3 px-6 rounded-full text-center font-medium hover:bg-nsblpa-light-blue transition-colors">
+                                Visit Team Site
+                            </a>
+                            <a href="apps.html" class="flex-1 border-2 border-nsblpa-blue text-nsblpa-blue py-3 px-6 rounded-full text-center font-medium hover:bg-nsblpa-blue hover:text-white transition-colors">
+                                Get Team App
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- League Info -->
+        <section class="py-20 bg-white">
+            <div class="max-w-6xl mx-auto px-5">
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <div class="p-8">
+                        <div class="w-20 h-20 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-3xl mx-auto mb-6">
+                            🏆
+                        </div>
+                        <h3 class="text-2xl font-bold text-nsblpa-blue mb-4">Championship Competition</h3>
+                        <p class="text-gray-600">Teams compete year-round for the ultimate sales championship, with rankings based on quota achievement, deal velocity, and customer satisfaction.</p>
+                    </div>
+                    <div class="p-8">
+                        <div class="w-20 h-20 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-3xl mx-auto mb-6">
+                            📱
+                        </div>
+                        <h3 class="text-2xl font-bold text-nsblpa-blue mb-4">Digital Integration</h3>
+                        <p class="text-gray-600">Each team has dedicated mobile apps for players and fans, providing real-time stats, leaderboards, and interactive engagement.</p>
+                    </div>
+                    <div class="p-8">
+                        <div class="w-20 h-20 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-3xl mx-auto mb-6">
+                            🌟
+                        </div>
+                        <h3 class="text-2xl font-bold text-nsblpa-blue mb-4">Player Development</h3>
+                        <p class="text-gray-600">Comprehensive training programs, mentorship opportunities, and continuous skill development for all team members.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-nsblpa-blue text-white py-12">
+        <div class="max-w-6xl mx-auto px-5">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold text-nsblpa-orange mb-4">League</h3>
+                    <ul class="space-y-2">
+                        <li><a href="ownership.html" class="hover:text-nsblpa-orange transition-colors">Ownership</a></li>
+                        <li><a href="teams.html" class="hover:text-nsblpa-orange transition-colors">Teams</a></li>
+                        <li><a href="apps.html" class="hover:text-nsblpa-orange transition-colors">Apps</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold text-nsblpa-orange mb-4">Teams</h3>
+                    <ul class="space-y-2">
+                        <li><a href="https://newyorkprofitpursuers.com/" target="_blank" rel="noopener" class="hover:text-nsblpa-orange transition-colors">New York Profit Pursuers</a></li>
+                        <li><a href="https://atlantarevenuerockstars.com/" target="_blank" rel="noopener" class="hover:text-nsblpa-orange transition-colors">Atlanta Revenue Rockstars</a></li>
+                        <li><a href="https://chicagosalessharks.com/" target="_blank" rel="noopener" class="hover:text-nsblpa-orange transition-colors">Chicago Sales Sharks</a></li>
+                        <li><a href="https://miamirevenuerunners.com/" target="_blank" rel="noopener" class="hover:text-nsblpa-orange transition-colors">Miami Revenue Runners</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold text-nsblpa-orange mb-4">Connect</h3>
+                    <ul class="space-y-2">
+                        <li><a href="contact.html" class="hover:text-nsblpa-orange transition-colors">Contact Us</a></li>
+                        <li><a href="salesbets-athlete.html" class="hover:text-nsblpa-orange transition-colors">SalesBets Athletes</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-600 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 National Sales Basketball League Players Association. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle - VANILLA JS
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!menuToggle.contains(e.target) && !mobileMenu.contains(e.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+
+        // Add loading animation to team cards
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0) scale(1)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe team cards
+        document.addEventListener('DOMContentLoaded', () => {
+            const teamCards = document.querySelectorAll('.bg-white.rounded-3xl');
+            teamCards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(50px) scale(0.95)';
+                card.style.transition = `opacity 0.6s ease ${index * 0.1}s, transform 0.6s ease ${index * 0.1}s`;
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>

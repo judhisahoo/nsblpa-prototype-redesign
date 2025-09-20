@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="National Sales Basketball League Players Association - Professional sales competition league">
+    <title>NSBLPA - National Sales Basketball League Players Association</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'nsblpa-blue': '#1a365d',
+                        'nsblpa-light-blue': '#2b77ad',
+                        'nsblpa-orange': '#ffa500',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue text-white sticky top-0 z-50 shadow-lg">
+        <nav class="max-w-6xl mx-auto px-5 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-bold hover:text-nsblpa-orange transition-colors">NSBLPA</a>
+            
+            <!-- Mobile menu button -->
+            <button class="md:hidden text-2xl" id="menuToggle" aria-label="Toggle navigation menu">
+                ☰
+            </button>
+            
+            <!-- Navigation links -->
+            <ul class="hidden md:flex space-x-8 text-lg font-medium" id="navLinks">
+                <li><a href="index.html" class="hover:text-nsblpa-orange transition-colors">Home</a></li>
+                <li><a href="ownership.html" class="hover:text-nsblpa-orange transition-colors">Ownership</a></li>
+                <li><a href="teams.html" class="hover:text-nsblpa-orange transition-colors">Teams</a></li>
+                <li><a href="apps.html" class="hover:text-nsblpa-orange transition-colors">Apps</a></li>
+                <li><a href="contact.html" class="hover:text-nsblpa-orange transition-colors">Contact</a></li>
+            </ul>
+            
+            <!-- Mobile menu -->
+            <div class="md:hidden fixed top-16 left-0 right-0 bg-nsblpa-blue shadow-lg hidden" id="mobileMenu">
+                <ul class="flex flex-col p-4 space-y-3 text-lg font-medium">
+                    <li><a href="index.html" class="block py-2 hover:text-nsblpa-orange transition-colors">Home</a></li>
+                    <li><a href="ownership.html" class="block py-2 hover:text-nsblpa-orange transition-colors">Ownership</a></li>
+                    <li><a href="teams.html" class="block py-2 hover:text-nsblpa-orange transition-colors">Teams</a></li>
+                    <li><a href="apps.html" class="block py-2 hover:text-nsblpa-orange transition-colors">Apps</a></li>
+                    <li><a href="contact.html" class="block py-2 hover:text-nsblpa-orange transition-colors">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue text-white py-20 relative overflow-hidden">
+            <div class="max-w-6xl mx-auto px-5 text-center relative z-10">
+                <h1 class="text-5xl md:text-6xl font-extrabold mb-6 drop-shadow-lg animate-fade-in">Welcome to NSBLPA</h1>
+                <p class="text-xl md:text-2xl mb-4 opacity-90">National Sales Basketball League Players Association</p>
+                <p class="text-lg md:text-xl mb-8 opacity-80">Where sales professionals compete at the highest level</p>
+                <a href="teams.html" class="inline-block bg-nsblpa-orange text-white px-8 py-4 rounded-full text-lg font-bold hover:scale-105 transition-transform shadow-lg hover:shadow-xl">
+                    Explore Teams
+                </a>
+            </div>
+            
+            <!-- Background Pattern -->
+            <div class="absolute inset-0 opacity-10">
+                <div class="w-32 h-32 border-2 border-white rounded-full absolute top-10 right-10 animate-pulse"></div>
+                <div class="w-24 h-24 border-2 border-white rounded-full absolute bottom-20 left-20 animate-pulse delay-150"></div>
+                <div class="w-16 h-16 border-2 border-white rounded-full absolute top-32 left-1/3 animate-pulse delay-300"></div>
+            </div>
+        </section>
+
+        <!-- Quick Stats -->
+        <section class="py-16 bg-gray-100">
+            <div class="max-w-6xl mx-auto px-5">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div class="bg-white p-6 rounded-2xl shadow-lg text-center hover:scale-105 transition-transform">
+                        <div class="text-4xl font-bold text-nsblpa-blue mb-2">7</div>
+                        <div class="text-gray-600 font-medium">Professional Teams</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-lg text-center hover:scale-105 transition-transform">
+                        <div class="text-4xl font-bold text-nsblpa-blue mb-2">15+</div>
+                        <div class="text-gray-600 font-medium">Mobile Apps</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-lg text-center hover:scale-105 transition-transform">
+                        <div class="text-4xl font-bold text-nsblpa-blue mb-2">1000+</div>
+                        <div class="text-gray-600 font-medium">Active Players</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-lg text-center hover:scale-105 transition-transform">
+                        <div class="text-4xl font-bold text-nsblpa-blue mb-2">24/7</div>
+                        <div class="text-gray-600 font-medium">Competition</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Links -->
+        <section class="py-20 bg-white">
+            <div class="max-w-6xl mx-auto px-5">
+                <h2 class="text-4xl font-bold text-center text-nsblpa-blue mb-12">Quick Access</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-2xl shadow-lg text-center hover:scale-105 hover:shadow-xl transition-all">
+                        <div class="w-16 h-16 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-2xl mx-auto mb-6">
+                            💼
+                        </div>
+                        <h3 class="text-2xl font-bold text-nsblpa-blue mb-4">League Ownership</h3>
+                        <p class="text-gray-600 mb-6">Discover investment opportunities and ownership structures in the NSBLPA</p>
+                        <a href="ownership.html" class="inline-block bg-nsblpa-light-blue text-white px-6 py-3 rounded-full font-medium hover:bg-nsblpa-blue transition-colors">
+                            Learn More
+                        </a>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-2xl shadow-lg text-center hover:scale-105 hover:shadow-xl transition-all">
+                        <div class="w-16 h-16 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-2xl mx-auto mb-6">
+                            🏆
+                        </div>
+                        <h3 class="text-2xl font-bold text-nsblpa-blue mb-4">Professional Teams</h3>
+                        <p class="text-gray-600 mb-6">Explore all 7 professional teams competing across major markets</p>
+                        <a href="teams.html" class="inline-block bg-nsblpa-light-blue text-white px-6 py-3 rounded-full font-medium hover:bg-nsblpa-blue transition-colors">
+                            View Teams
+                        </a>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-2xl shadow-lg text-center hover:scale-105 hover:shadow-xl transition-all">
+                        <div class="w-16 h-16 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-full flex items-center justify-center text-white text-2xl mx-auto mb-6">
+                            📱
+                        </div>
+                        <h3 class="text-2xl font-bold text-nsblpa-blue mb-4">Mobile Applications</h3>
+                        <p class="text-gray-600 mb-6">Download official team apps, fan apps, and league management tools</p>
+                        <a href="apps.html" class="inline-block bg-nsblpa-light-blue text-white px-6 py-3 rounded-full font-medium hover:bg-nsblpa-blue transition-colors">
+                            Get Apps
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-nsblpa-blue text-white py-12">
+        <div class="max-w-6xl mx-auto px-5">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold text-nsblpa-orange mb-4">League</h3>
+                    <ul class="space-y-2">
+                        <li><a href="ownership.html" class="hover:text-nsblpa-orange transition-colors">Ownership</a></li>
+                        <li><a href="teams.html" class="hover:text-nsblpa-orange transition-colors">Teams</a></li>
+                        <li><a href="apps.html" class="hover:text-nsblpa-orange transition-colors">Apps</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold text-nsblpa-orange mb-4">Teams</h3>
+                    <ul class="space-y-2">
+                        <li><a href="https://newyorkprofitpursuers.com/" target="_blank" rel="noopener" class="hover:text-nsblpa-orange transition-colors">New York Profit Pursuers</a></li>
+                        <li><a href="https://atlantarevenuerockstars.com/" target="_blank" rel="noopener" class="hover:text-nsblpa-orange transition-colors">Atlanta Revenue Rockstars</a></li>
+                        <li><a href="https://chicagosalessharks.com/" target="_blank" rel="noopener" class="hover:text-nsblpa-orange transition-colors">Chicago Sales Sharks</a></li>
+                        <li><a href="https://miamirevenuerunners.com/" target="_blank" rel="noopener" class="hover:text-nsblpa-orange transition-colors">Miami Revenue Runners</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold text-nsblpa-orange mb-4">Connect</h3>
+                    <ul class="space-y-2">
+                        <li><a href="contact.html" class="hover:text-nsblpa-orange transition-colors">Contact Us</a></li>
+                        <li><a href="salesbets-athlete.html" class="hover:text-nsblpa-orange transition-colors">SalesBets Athletes</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-600 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 National Sales Basketball League Players Association. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle - VANILLA JS
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!menuToggle.contains(e.target) && !mobileMenu.contains(e.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+
+        // Smooth scroll for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add scroll effect to header
+        let lastScrollTop = 0;
+        const header = document.querySelector('header');
+
+        window.addEventListener('scroll', () => {
+            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            
+            if (scrollTop > lastScrollTop && scrollTop > 100) {
+                header.style.transform = 'translateY(-100%)';
+            } else {
+                header.style.transform = 'translateY(0)';
+            }
+            
+            lastScrollTop = scrollTop;
+        });
+
+        // Fade-in animation for hero text
+        window.addEventListener('load', () => {
+            const hero = document.querySelector('h1');
+            hero.style.opacity = '0';
+            hero.style.transform = 'translateY(30px)';
+            hero.style.transition = 'opacity 1s ease-out, transform 1s ease-out';
+            
+            setTimeout(() => {
+                hero.style.opacity = '1';
+                hero.style.transform = 'translateY(0)';
+            }, 100);
+        });
+    </script>
+</body>
+</html>

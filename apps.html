@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Download NSBLPA mobile apps - Team apps, Fan apps, and League management tools">
+    <title>Apps - NSBLPA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'nsblpa-blue': '#1a365d',
+                        'nsblpa-light-blue': '#2b77ad',
+                        'nsblpa-orange': '#ffa500',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue text-white sticky top-0 z-50 shadow-lg">
+        <nav class="max-w-6xl mx-auto px-5 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-bold hover:text-nsblpa-orange transition-colors">NSBLPA</a>
+            
+            <!-- Mobile menu button -->
+            <button class="md:hidden text-2xl" id="menuToggle" aria-label="Toggle navigation menu">
+                ☰
+            </button>
+            
+            <!-- Navigation links -->
+            <ul class="hidden md:flex space-x-8 text-lg font-medium" id="navLinks">
+                <li><a href="index.html" class="hover:text-nsblpa-orange transition-colors">Home</a></li>
+                <li><a href="ownership.html" class="hover:text-nsblpa-orange transition-colors">Ownership</a></li>
+                <li><a href="teams.html" class="hover:text-nsblpa-orange transition-colors">Teams</a></li>
+                <li><a href="apps.html" class="text-nsblpa-orange">Apps</a></li>
+                <li><a href="contact.html" class="hover:text-nsblpa-orange transition-colors">Contact</a></li>
+            </ul>
+            
+            <!-- Mobile menu -->
+            <div class="md:hidden fixed top-16 left-0 right-0 bg-nsblpa-blue shadow-lg hidden" id="mobileMenu">
+                <ul class="flex flex-col p-4 space-y-3 text-lg font-medium">
+                    <li><a href="index.html" class="block py-2 hover:text-nsblpa-orange transition-colors">Home</a></li>
+                    <li><a href="ownership.html" class="block py-2 hover:text-nsblpa-orange transition-colors">Ownership</a></li>
+                    <li><a href="teams.html" class="block py-2 hover:text-nsblpa-orange transition-colors">Teams</a></li>
+                    <li><a href="apps.html" class="block py-2 text-nsblpa-orange">Apps</a></li>
+                    <li><a href="contact.html" class="block py-2 hover:text-nsblpa-orange transition-colors">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue text-white py-16">
+            <div class="max-w-6xl mx-auto px-5 text-center">
+                <h1 class="text-5xl font-extrabold mb-4">Mobile Applications</h1>
+                <p class="text-xl opacity-90">Download official NSBLPA apps for teams, fans, and league management</p>
+            </div>
+        </section>
+
+        <!-- Featured Apps -->
+        <section class="py-20 bg-white">
+            <div class="max-w-6xl mx-auto px-5">
+                <h2 class="text-4xl font-bold text-center text-nsblpa-blue mb-12">Featured Apps</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue text-white p-8 rounded-3xl text-center relative overflow-hidden">
+                        <div class="absolute inset-0 opacity-20">
+                            <div class="w-32 h-32 border-2 border-white rounded-full absolute -top-10 -right-10 animate-pulse"></div>
+                            <div class="w-24 h-24 border-2 border-white rounded-full absolute -bottom-5 -left-5 animate-pulse delay-150"></div>
+                        </div>
+                        <div class="relative z-10">
+                            <h3 class="text-3xl font-bold mb-4">SalesBets Influencers</h3>
+                            <p class="text-lg mb-6 opacity-90">The premier app for sales professionals and influencers to connect, compete, and grow their networks.</p>
+                            <a href="https://play.google.com/store/apps/details?id=com.salesbet.influencers" target="_blank" rel="noopener" 
+                               class="inline-block bg-white text-nsblpa-blue px-8 py-4 rounded-full font-bold text-lg hover:scale-105 transition-transform shadow-lg">
+                                Download Now
+                            </a>
+                        </div>
+                    </div>
+                    <div class="bg-gradient-to-r from-yellow-500 to-yellow-600 text-white p-8 rounded-3xl text-center relative overflow-hidden">
+                        <div class="absolute inset-0 opacity-20">
+                            <div class="w-32 h-32 border-2 border-white rounded-full absolute -top-10 -left-10 animate-pulse"></div>
+                            <div class="w-24 h-24 border-2 border-white rounded-full absolute -bottom-5 -right-5 animate-pulse delay-150"></div>
+                        </div>
+                        <div class="relative z-10">
+                            <h3 class="text-3xl font-bold mb-4">Team Owners Hub</h3>
+                            <p class="text-lg mb-6 opacity-90">Exclusive access for team owners to manage operations, view analytics, and make strategic decisions.</p>
+                            <a href="https://play.google.com/store/apps/details?id=com.nsblpa.team_owners" target="_blank" rel="noopener" 
+                               class="inline-block bg-white text-yellow-600 px-8 py-4 rounded-full font-bold text-lg hover:scale-105 transition-transform shadow-lg">
+                                Download Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- App Categories -->
+        <section class="py-20 bg-gray-100">
+            <div class="max-w-7xl mx-auto px-5">
+                <!-- Team Apps -->
+                <div class="mb-20">
+                    <h2 class="text-3xl font-bold text-center text-nsblpa-blue mb-4">Team Apps</h2>
+                    <p class="text-center text-gray-600 mb-12 text-lg">Official applications for each professional team</p>
+                    <div class="grid lg:grid-cols-3 md:grid-cols-2 gap-6">
+                        <!-- New York Team App -->
+                        <div class="bg-white rounded-3xl p-6 shadow-lg hover:scale-105 hover:shadow-xl transition-all duration-300 border-t-4 border-nsblpa-blue">
+                            <div class="flex items-center mb-4">
+                                <div class="w-14 h-14 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-2xl flex items-center justify-center text-white text-xl font-bold mr-4">
+                                    NY
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold text-nsblpa-blue">New York Team App</h3>
+                                    <p class="text-nsblpa-light-blue text-sm">Profit Pursuers</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 mb-4 text-sm leading-relaxed">Stay connected with the New York Profit Pursuers team. Track performance, view leaderboards, and access exclusive content.</p>
+                            <ul class="text-sm text-gray-600 mb-6 space-y-1">
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Real-time performance metrics</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Team leaderboards</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Exclusive team content</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Direct player communication</li>
+                            </ul>
+                            <a href="https://play.google.com/store/apps/details?id=com.nsblpa.newyork" target="_blank" rel="noopener" 
+                               class="block bg-nsblpa-blue text-white py-3 px-4 rounded-2xl text-center font-medium hover:bg-nsblpa-light-blue transition-colors">
+                                📱 Download from Play Store
+                            </a>
+                        </div>
+
+                        <!-- Miami Team App -->
+                        <div class="bg-white rounded-3xl p-6 shadow-lg hover:scale-105 hover:shadow-xl transition-all duration-300 border-t-4 border-nsblpa-blue">
+                            <div class="flex items-center mb-4">
+                                <div class="w-14 h-14 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-2xl flex items-center justify-center text-white text-xl font-bold mr-4">
+                                    MIA
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold text-nsblpa-blue">Miami Team App</h3>
+                                    <p class="text-nsblpa-light-blue text-sm">Revenue Runners</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 mb-4 text-sm leading-relaxed">Connect with the Miami Revenue Runners. Fast-paced updates and interactive features for the dynamic Miami market.</p>
+                            <ul class="text-sm text-gray-600 mb-6 space-y-1">
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Live performance tracking</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> International market insights</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Team collaboration tools</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Achievement rewards</li>
+                            </ul>
+                            <a href="https://play.google.com/store/apps/details?id=com.nsblpa.miami" target="_blank" rel="noopener" 
+                               class="block bg-nsblpa-blue text-white py-3 px-4 rounded-2xl text-center font-medium hover:bg-nsblpa-light-blue transition-colors">
+                                📱 Download from Play Store
+                            </a>
+                        </div>
+
+                        <!-- Texas Team App -->
+                        <div class="bg-white rounded-3xl p-6 shadow-lg hover:scale-105 hover:shadow-xl transition-all duration-300 border-t-4 border-nsblpa-blue">
+                            <div class="flex items-center mb-4">
+                                <div class="w-14 h-14 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-2xl flex items-center justify-center text-white text-xl font-bold mr-4">
+                                    TX
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold text-nsblpa-blue">Texas Team App</h3>
+                                    <p class="text-nsblpa-light-blue text-sm">Deal Makers</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 mb-4 text-sm leading-relaxed">Everything's bigger in Texas, including our app features. Comprehensive tools for the Texas Deal Makers team.</p>
+                            <ul class="text-sm text-gray-600 mb-6 space-y-1">
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Large deal tracking</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Territory management</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Team networking</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Performance analytics</li>
+                            </ul>
+                            <a href="https://play.google.com/store/apps/details?id=com.nsblpa.texas" target="_blank" rel="noopener" 
+                               class="block bg-nsblpa-blue text-white py-3 px-4 rounded-2xl text-center font-medium hover:bg-nsblpa-light-blue transition-colors">
+                                📱 Download from Play Store
+                            </a>
+                        </div>
+
+                        <!-- Atlanta Team App -->
+                        <div class="bg-white rounded-3xl p-6 shadow-lg hover:scale-105 hover:shadow-xl transition-all duration-300 border-t-4 border-nsblpa-blue">
+                            <div class="flex items-center mb-4">
+                                <div class="w-14 h-14 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-2xl flex items-center justify-center text-white text-xl font-bold mr-4">
+                                    ATL
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold text-nsblpa-blue">Atlanta Team App</h3>
+                                    <p class="text-nsblpa-light-blue text-sm">Revenue Rockstars</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 mb-4 text-sm leading-relaxed">Rock the Southeast market with the Atlanta Revenue Rockstars team app. Features designed for regional sales excellence.</p>
+                            <ul class="text-sm text-gray-600 mb-6 space-y-1">
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Regional market data</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Team performance metrics</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Collaborative features</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Training resources</li>
+                            </ul>
+                            <a href="https://play.google.com/store/apps/details?id=com.nsblpa.atlanta" target="_blank" rel="noopener" 
+                               class="block bg-nsblpa-blue text-white py-3 px-4 rounded-2xl text-center font-medium hover:bg-nsblpa-light-blue transition-colors">
+                                📱 Download from Play Store
+                            </a>
+                        </div>
+
+                        <!-- Chicago Team App -->
+                        <div class="bg-white rounded-3xl p-6 shadow-lg hover:scale-105 hover:shadow-xl transition-all duration-300 border-t-4 border-nsblpa-blue">
+                            <div class="flex items-center mb-4">
+                                <div class="w-14 h-14 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-2xl flex items-center justify-center text-white text-xl font-bold mr-4">
+                                    CHI
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold text-nsblpa-blue">Chicago Team App</h3>
+                                    <p class="text-nsblpa-light-blue text-sm">Sales Sharks</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 mb-4 text-sm leading-relaxed">Fierce competition tools for the Chicago Sales Sharks. Navigate the Windy City market with precision.</p>
+                            <ul class="text-sm text-gray-600 mb-6 space-y-1">
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Competitive analytics</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Market intelligence</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Team strategy tools</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Performance benchmarks</li>
+                            </ul>
+                            <a href="https://play.google.com/store/apps/details?id=com.nsblpa.chicago" target="_blank" rel="noopener" 
+                               class="block bg-nsblpa-blue text-white py-3 px-4 rounded-2xl text-center font-medium hover:bg-nsblpa-light-blue transition-colors">
+                                📱 Download from Play Store
+                            </a>
+                        </div>
+
+                        <!-- DC Team App -->
+                        <div class="bg-white rounded-3xl p-6 shadow-lg hover:scale-105 hover:shadow-xl transition-all duration-300 border-t-4 border-nsblpa-blue">
+                            <div class="flex items-center mb-4">
+                                <div class="w-14 h-14 bg-gradient-to-r from-nsblpa-blue to-nsblpa-light-blue rounded-2xl flex items-center justify-center text-white text-xl font-bold mr-4">
+                                    DC
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold text-nsblpa-blue">DC Team App</h3>
+                                    <p class="text-nsblpa-light-blue text-sm">Sales Eagles</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 mb-4 text-sm leading-relaxed">Soar above the competition with the DC Sales Eagles app. Strategic tools for government and enterprise sales.</p>
+                            <ul class="text-sm text-gray-600 mb-6 space-y-1">
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Government contract tracking</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Enterprise deal pipeline</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Compliance tools</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Strategic planning</li>
+                            </ul>
+                            <a href="https://play.google.com/store/apps/details?id=com.nsblpa.dc" target="_blank" rel="noopener" 
+                               class="block bg-nsblpa-blue text-white py-3 px-4 rounded-2xl text-center font-medium hover:bg-nsblpa-light-blue transition-colors">
+                                📱 Download from Play Store
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fan Apps -->
+                <div class="mb-20">
+                    <h2 class="text-3xl font-bold text-center text-nsblpa-blue mb-4">Fan Apps</h2>
+                    <p class="text-center text-gray-600 mb-12 text-lg">Interactive apps for fans to follow their favorite teams</p>
+                    <div class="grid lg:grid-cols-3 md:grid-cols-2 gap-6">
+                        <!-- Texas Fan App -->
+                        <div class="bg-white rounded-3xl p-6 shadow-lg hover:scale-105 hover:shadow-xl transition-all duration-300 border-t-4 border-yellow-500">
+                            <div class="flex items-center mb-4">
+                                <div class="w-14 h-14 bg-gradient-to-r from-yellow-500 to-yellow-600 rounded-2xl flex items-center justify-center text-white text-xl font-bold mr-4">
+                                    🏆
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold text-nsblpa-blue">Texas Fan App</h3>
+                                    <p class="text-nsblpa-light-blue text-sm">Deal Makers Fans</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 mb-4 text-sm leading-relaxed">Follow the Texas Deal Makers with exclusive fan content, live updates, and interactive features.</p>
+                            <ul class="text-sm text-gray-600 mb-6 space-y-1">
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Live game updates</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Player statistics</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Fan community</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Exclusive content</li>
+                            </ul>
+                            <a href="https://play.google.com/store/apps/details?id=com.nsblpa.fan.texas" target="_blank" rel="noopener" 
+                               class="block bg-yellow-500 text-white py-3 px-4 rounded-2xl text-center font-medium hover:bg-yellow-600 transition-colors">
+                                📱 Download from Play Store
+                            </a>
+                        </div>
+
+                        <!-- Atlanta Fan App -->
+                        <div class="bg-white rounded-3xl p-6 shadow-lg hover:scale-105 hover:shadow-xl transition-all duration-300 border-t-4 border-yellow-500">
+                            <div class="flex items-center mb-4">
+                                <div class="w-14 h-14 bg-gradient-to-r from-yellow-500 to-yellow-600 rounded-2xl flex items-center justify-center text-white text-xl font-bold mr-4">
+                                    🏆
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold text-nsblpa-blue">Atlanta Fan App</h3>
+                                    <p class="text-nsblpa-light-blue text-sm">Revenue Rockstars Fans</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 mb-4 text-sm leading-relaxed">Rock with the Atlanta Revenue Rockstars fan community. Get insider access and fan-exclusive features.</p>
+                            <ul class="text-sm text-gray-600 mb-6 space-y-1">
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Behind-the-scenes content</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Fan polls and voting</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Team merchandise</li>
+                                <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Event notifications</li>
+                            </ul>
+                            <a href="https://play.google.com/store/apps/details?id=com.nsblpa.fan.atlanta" target="_blank" rel="noopener" 
+                               class="block bg-yellow-500 text-white py-3 px-4 rounded-2xl text-center font-medium hover:bg-yellow-600 transition-colors">
+                                📱 Download from Play Store
+                            </a>
+                        </div>
+
+                        <!-- Additional Fan Apps - showing 3 more for brevity -->
+                        <div class="bg-white rounded-3xl p-6 shadow-lg hover:scale-105 hover:shadow-xl transition-all duration-300 border-t-4 border-yellow-500">
+                            <div class="flex items-center mb-4">
+                                <div class="w-14 h-14 bg-gradient-to-r from-yellow-500 to-yellow-600 rounded-2xl flex items-center justify-center text-white text-xl font-bold mr-4">
+                                    🏆
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold text-nsblpa-blue">Chicago Fan App</h3>
+                                    <p class="text-nsblpa-light-blue text-sm">Sales Sharks Fans</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-600 mb-4 text-sm leading-relaxed">Dive deep into Sales Sharks territory with comprehensive fan features and community interaction.</p>
+                            <a href="https://play.google.com/store/apps/details?id=com.nsblpa.fan.chicago" target="_blank" rel="noopener" 
+                               class="block bg-yellow-500 text-white py-3 px-4 rounded-2xl text-center font-medium hover:bg-yellow-600 transition-colors">
+                                📱 Download from Play Store
+                            </a>
+                        </div>
+
+                        <!-- More Fan Apps - compact version -->
+                        <div class="bg-white rounded-3xl p-6 shadow-lg hover:scale-105 hover:shadow-xl transition-all duration-300 border-t-4 border-yellow-500">
+                            <div class="text-center">
+                                <div class="w-14 h-14 bg-gradient-to-r from-yellow-500 to-yellow-600 rounded-2xl flex items-center justify-center text-white text-xl font-bold mx-auto mb-4">
+                                    🏆
+                                </div>
+                                <h3 class="text-lg font-bold text-nsblpa-blue mb-2">More Fan Apps</h3>
+                                <p class="text-gray-600 text-sm mb-4">Miami, New York, DC & Denver fan apps available</p>
+                                <div class="space-y-2">
+                                    <a href="https://play.google.com/store/apps/details?id=com.nblpa.fan.miami" target="_blank" rel="noopener" 
+                                       class="block text-nsblpa-blue hover:text-nsblpa-light-blue transition-colors text-sm">Miami Fans →</a>
+                                    <a href="https://play.google.com/store/apps/details?id=com.nsblpa.fan.newyork" target="_blank" rel="noopener" 
+                                       class="block text-nsblpa-blue hover:text-nsblpa-light-blue transition-colors text-sm">New York Fans →</a>
+                                    <a href="https://play.google.com/store/apps/details?id=com.nsblpa.fan.dc" target="_blank" rel="noopener" 
+                                       class="block text-nsblpa-blue hover:text-nsblpa-light-blue transition-colors text-sm">DC Fans →</a>
+                                    <a href="https://play.google.com/store/apps/details?id=com.nsblpa.fan.denvers" target="_blank" rel="noopener" 
+                                       class="block text-nsblpa-blue hover:text-nsblpa-light-blue transition-colors text-sm">Denver Fans →</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- League & Network Apps -->
+                <div>
+                    <h2 class="text-3xl font-bold text-center text-nsblpa-blue mb-4">League & Network Apps</h2>
+                    <p class="text-center text-gray-600 mb-12 text-lg">Official league management and network applications</p>
+                    <div class="grid lg:grid-cols-2 xl:grid-cols-4 gap-6">
+                        <!-- FVN Network -->
+                        <div class="bg-white rounded-3xl p-6 shadow-lg hover:scale-105 hover:shadow-xl transition-all duration-300 border-t-4 border-green-500">
+                            <div class="text-center">
+                                <div class="w-14 h-14 bg-gradient-to-r from-green-500 to-green-600 rounded-2xl flex items-center justify-center text-white text-2xl mx-auto mb-4">
+                                    🏢
+                                </div>
+                                <h3 class="text-lg font-bold text-nsblpa-blue mb-2">FVN Network</h3>
+                                <p class="text-nsblpa-light-blue text-sm mb-4">Professional Network</p>
+                                <p class="text-gray-600 text-sm mb-6 leading-relaxed">Connect with the professional sales network. Build relationships and expand your business connections.</p>
+                                <a href="https://play.google.com/store/apps/details?id=com.fvn.network" target="_blank" rel="noopener" 
+                                   class="block bg-green-500 text-white py-3 px-4 rounded-2xl text-center font-medium hover:bg-green-600 transition-colors">
+                                    📱 Download
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Players App -->
+                        <div class="bg-white rounded-3xl p-6 shadow-lg hover:scale-105 hover:shadow-xl transition-all duration-300 border-t-4 border-green-500">
+                            <div class="text-center">
+                                <div class="w-14 h-14 bg-gradient-to-r from-green-500 to-green-600 rounded-2xl flex items-center justify-center text-white text-2xl mx-auto mb-4">
+                                    👥
+                                </div>
+                                <h3 class="text-lg font-bold text-nsblpa-blue mb-2">Players App</h3>
+                                <p class="text-nsblpa-light-blue text-sm mb-4">League Players</p>
+                                <p class="text-gray-600 text-sm mb-6 leading-relaxed">Exclusive app for registered NSBLPA players with comprehensive features and league integration.</p>
+                                <a href="https://play.google.com/store/apps/details?id=com.nsblpa.playersapp" target="_blank" rel="noopener" 
+                                   class="block bg-green-500 text-white py-3 px-4 rounded-2xl text-center font-medium hover:bg-green-600 transition-colors">
+                                    📱 Download
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- FVN Live Sports -->
+                        <div class="bg-white rounded-3xl p-6 shadow-lg hover:scale-105 hover:shadow-xl transition-all duration-300 border-t-4 border-green-500">
+                            <div class="text-center">
+                                <div class="w-14 h-14 bg-gradient-to-r from-green-500 to-green-600 rounded-2xl flex items-center justify-center text-white text-2xl mx-auto mb-4">
+                                    📺
+                                </div>
+                                <h3 class="text-lg font-bold text-nsblpa-blue mb-2">FVN Live Sports</h3>
+                                <p class="text-nsblpa-light-blue text-sm mb-4">Live Broadcasting</p>
+                                <p class="text-gray-600 text-sm mb-6 leading-relaxed">Watch live NSBLPA competitions and events. Never miss a moment of the action with live streaming.</p>
+                                <a href="https://play.google.com/store/apps/details?id=com.fvn.livesports" target="_blank" rel="noopener" 
+                                   class="block bg-green-500 text-white py-3 px-4 rounded-2xl text-center font-medium hover:bg-green-600 transition-colors">
+                                    📱 Download
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- SalesBets Advertisers -->
+                        <div class="bg-white rounded-3xl p-6 shadow-lg hover:scale-105 hover:shadow-xl transition-all duration-300 border-t-4 border-green-500">
+                            <div class="text-center">
+                                <div class="w-14 h-14 bg-gradient-to-r from-green-500 to-green-600 rounded-2xl flex items-center justify-center text-white text-2xl mx-auto mb-4">
+                                    📊
+                                </div>
+                                <h3 class="text-lg font-bold text-nsblpa-blue mb-2">SalesBets Advertisers</h3>
+                                <p class="text-nsblpa-light-blue text-sm mb-4">Advertising Platform</p>
+                                <p class="text-gray-600 text-sm mb-6 leading-relaxed">Advertising platform for businesses to reach the NSBLPA audience with targeted campaigns.</p>
+                                <a href="https://play.google.com/store/apps/details?id=com.salesbet.advertisers" target="_blank" rel="noopener" 
+                                   class="block bg-green-500 text-white py-3 px-4 rounded-2xl text-center font-medium hover:bg-green-600 transition-colors">
+                                    📱 Download
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-nsblpa-blue text-white py-12">
+        <div class="max-w-6xl mx-auto px-5">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold text-nsblpa-orange mb-4">League</h3>
+                    <ul class="space-y-2">
+                        <li><a href="ownership.html" class="hover:text-nsblpa-orange transition-colors">Ownership</a></li>
+                        <li><a href="teams.html" class="hover:text-nsblpa-orange transition-colors">Teams</a></li>
+                        <li><a href="apps.html" class="hover:text-nsblpa-orange transition-colors">Apps</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold text-nsblpa-orange mb-4">Teams</h3>
+                    <ul class="space-y-2">
+                        <li><a href="https://newyorkprofitpursuers.com/" target="_blank" rel="noopener" class="hover:text-nsblpa-orange transition-colors">New York Profit Pursuers</a></li>
+                        <li><a href="https://atlantarevenuerockstars.com/" target="_blank" rel="noopener" class="hover:text-nsblpa-orange transition-colors">Atlanta Revenue Rockstars</a></li>
+                        <li><a href="https://chicagosalessharks.com/" target="_blank" rel="noopener" class="hover:text-nsblpa-orange transition-colors">Chicago Sales Sharks</a></li>
+                        <li><a href="https://miamirevenuerunners.com/" target="_blank" rel="noopener" class="hover:text-nsblpa-orange transition-colors">Miami Revenue Runners</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold text-nsblpa-orange mb-4">Connect</h3>
+                    <ul class="space-y-2">
+                        <li><a href="contact.html" class="hover:text-nsblpa-orange transition-colors">Contact Us</a></li>
+                        <li><a href="salesbets-athlete.html" class="hover:text-nsblpa-orange transition-colors">SalesBets Athletes</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-600 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 National Sales Basketball League Players Association. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle - VANILLA JS
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!menuToggle.contains(e.target) && !mobileMenu.contains(e.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+
+        // App card animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0) scale(1)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe app cards
+        document.addEventListener('DOMContentLoaded', () => {
+            const appCards = document.querySelectorAll('.bg-white.rounded-3xl');
+            appCards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(30px) scale(0.95)';
+                card.style.transition = `opacity 0.6s ease ${index * 0.05}s, transform 0.6s ease ${index * 0.05}s`;
+                observer.observe(card);
+            });
+        });
+
+        // Track app downloads (analytics placeholder)
+        document.querySelectorAll('a[href*="play.google.com"]').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const appName = this.closest('.rounded-3xl')?.querySelector('h3')?.textContent || 'Unknown App';
+                console.log(`Download initiated for: ${appName}`);
+                // Analytics tracking would go here
+            });
+        });
+    </script>
+</body>
+</html>
